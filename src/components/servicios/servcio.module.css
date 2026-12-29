@@ -1,0 +1,190 @@
+.servicios {
+  max-width: 980px;
+  margin: 28px auto 70px;
+  padding: 0 28px 48px;
+  background-color: #fffdfb;
+  color: #302124;
+}
+
+.encabezado {
+  padding: 56px 0 22px;
+}
+
+.seccion {
+  margin-bottom: 22px;
+  color: #b87d80;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+
+.encabezado h1 {
+  margin-bottom: 18px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(46px, 7vw, 72px);
+  font-weight: 400;
+  line-height: 0.95;
+}
+
+.encabezado h1 em,
+.tituloGrupo {
+  color: #bd8588;
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 400;
+}
+
+.parrafo {
+  max-width: 760px;
+  color: #5d4d4f;
+  font-size: clamp(17px, 2vw, 21px);
+  line-height: 1.55;
+}
+
+.portada {
+  position: relative;
+  height: clamp(300px, 52vw, 470px);
+  margin: 12px 0 26px;
+  overflow: hidden;
+  border-radius: 42px;
+  background: #ead9d5;
+}
+
+.portada img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 50%;
+}
+
+.badge {
+  position: absolute;
+  left: 18px;
+  bottom: 18px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.92);
+  color: #4f4244;
+  font-size: 14px;
+}
+
+.badge b {
+  color: #b87d80;
+}
+
+.filtros {
+  display: flex;
+  gap: 12px;
+  margin: 0 0 38px;
+  overflow-x: auto;
+  padding-bottom: 5px;
+}
+
+.filtro {
+  flex: 0 0 auto;
+  padding: 12px 24px;
+  border: 1px solid #d9c3c3;
+  border-radius: 999px;
+  background: #fff;
+  color: #3b3032;
+  font: inherit;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.filtroActivo {
+  border-color: #302124;
+  background: #302124;
+  color: #fff;
+}
+
+.serviciosGrid {
+  display: grid;
+  gap: 38px;
+}
+
+.grupo {
+  padding-bottom: 4px;
+}
+
+.tituloGrupo {
+  margin-bottom: 15px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #d6bfc0;
+  font-size: clamp(30px, 5vw, 39px);
+  font-style: italic;
+}
+
+.tituloGrupo span {
+  font-size: 0.8em;
+  font-style: normal;
+}
+
+.servicioCard {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 24px;
+  align-items: baseline;
+  padding: 10px 0;
+  border-bottom: 1px solid #eadede;
+}
+
+.nombreServicio {
+  font-size: clamp(16px, 2.2vw, 19px);
+  font-weight: 600;
+  line-height: 1.35;
+  text-transform: uppercase;
+}
+
+.detalle {
+  color: #5d4d4f;
+  font-size: clamp(15px, 2vw, 18px);
+  white-space: nowrap;
+}
+
+.cta {
+  display: flex;
+  width: fit-content;
+  max-width: 100%;
+  gap: 12px;
+  align-items: center;
+  justify-content: center;
+  margin: 42px auto 0;
+  padding: 15px 28px;
+  border-radius: 999px;
+  background: #b87d80;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+@media (max-width: 640px) {
+  .servicios {
+    margin-top: 10px;
+    padding: 0 18px 38px;
+  }
+
+  .encabezado {
+    padding-top: 38px;
+  }
+
+  .portada {
+    border-radius: 28px;
+  }
+
+  .badge {
+    left: 12px;
+    bottom: 12px;
+  }
+
+  .servicioCard {
+    grid-template-columns: 1fr;
+    gap: 5px;
+    padding: 13px 0;
+  }
+
+  .detalle {
+    white-space: normal;
+  }
+}
+
